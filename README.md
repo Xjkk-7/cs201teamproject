@@ -1,4 +1,4 @@
-# csci201teamproject
+# Group Project Manager App
 
 ## Deployment Instructions
 
